@@ -1,0 +1,6 @@
+model:
+  yolo_model : "yolo26n.pt"
+  conf_threshold: 0.3
+
+data:
+  image_extension: [".jpg", ".jpeg", ".png"]

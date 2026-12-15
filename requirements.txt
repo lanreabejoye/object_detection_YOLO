@@ -1,0 +1,9 @@
+ultralytics
+streamlit
+opencv-contrib-python
+pyyaml
+pillow
+pandas
+numpy
+
+
